@@ -1,0 +1,26 @@
+# App Configuration
+APP_NAME: github.com/Firmansyah845/book-app
+APP_ENV: development
+LOG_LEVEL: DEBUG
+SERVER_PORT: 8080
+READ_TIMEOUT_MS: 2000
+WRITE_TIMEOUT_MS: 2000
+IDLE_TIMEOUT_MS: 2000
+APP_VERSION: 1.0.0
+
+# Database Configuration
+DB_CONNECTION_MAX_LIFETIME_MINUTE: 5
+DB_HOST: localhost
+DB_NAME: bookstore
+SSL_MODE: disable
+DB_PASSWORD: password
+DB_POOL_SIZE: 20
+DB_PORT: 5432
+DB_READ_TIMEOUT: 2500
+DB_USER: postgres
+DB_WRITE_TIMEOUT: 2500
+
+# JWT Configuration
+JWT_SECRET: your-super-secret-key
+JWT_EXPIRY_MINUTE: 1440
+JWT_ISSUER: bookstore-api
